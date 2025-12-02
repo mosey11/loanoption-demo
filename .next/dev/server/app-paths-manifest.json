@@ -1,0 +1,10 @@
+{
+  "/brokers/page": "app/brokers/page.js",
+  "/funnel/page": "app/funnel/page.js",
+  "/lenders/page": "app/lenders/page.js",
+  "/page": "app/page.js",
+  "/pipeline/page": "app/pipeline/page.js",
+  "/predictions/page": "app/predictions/page.js",
+  "/reports/page": "app/reports/page.js",
+  "/settings/page": "app/settings/page.js"
+}
